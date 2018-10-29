@@ -62,6 +62,7 @@ El código python esta bajo licencia licencia GPL3, con permiso de modificación
 
 ## Evaluación inicial:
 
-### Robots.txt No existe ningún tipo de robot en la web. La dirección[www.bolsamadrid.es/robots.txt](www.bolsamadrid.es/robots.txt) da error: **pagina no encontrada**
+### Robots.txt 
+No existe ningún tipo de robot en la web. La dirección[www.bolsamadrid.es/robots.txt](www.bolsamadrid.es/robots.txt) da error: **pagina no encontrada**
 
 
